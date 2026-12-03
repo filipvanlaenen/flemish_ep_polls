@@ -6,7 +6,15 @@
   </author>
   <id>https://filipvanlaenen.github.io/flemish_ep_polls</id>
   <title>All Registered Polls for the European Parliament</title>
-  <updated>2026-09-19T08:55:25.790178+02:00</updated>
+  <updated>2026-12-03T19:23:07.944961+01:00</updated>
+  <entry>
+    <content type="xhtml"><div xmlns="http://www.w3.org/1999/xhtml"><ul><li>Groen (Greens/EFA): 4.5–7.4%, 0–1 seats</li><li>Anders (RE): 4.6–7.5%, 0–1 seats</li><li>Partij van de Arbeid van België (GUE/NGL): 9.1–13.0%, 1–2 seats</li><li>Vooruit (S&amp;D): 11.2–15.5%, 1–2 seats</li><li>Vlaams Belang (PfE): 25.8–31.4%, 4–5 seats</li><li>Christen-Democratisch en Vlaams (EPP): 10.5–14.6%, 1–2 seats</li><li>Nieuw-Vlaamse Alliantie (ECR): 19.4–24.6%, 3–4 seats</li></ul></div></content>
+    <id>https://filipvanlaenen.github.io/flemish_ep_polls/2026-11-26-iVOX.html</id>
+    <link href="https://filipvanlaenen.github.io/flemish_ep_polls/2026-11-26-iVOX.html"/>
+    <title>Opinion Poll by iVOX for Het Laatste Nieuws and VTM, 26 November 2026</title>
+    <updated>2026-12-03T19:23:07.944961+01:00</updated>
+    <dc:date>2026-12-03T19:23:07.944961+01:00</dc:date>
+  </entry>
   <entry>
     <content type="xhtml"><div xmlns="http://www.w3.org/1999/xhtml"><ul><li>Groen (Greens/EFA): 4.9–7.9%, 0–1 seats</li><li>Anders (RE): 4.8–7.8%, 0–1 seats</li><li>Partij van de Arbeid van België (GUE/NGL): 8.3–12.0%, 1–2 seats</li><li>Vooruit (S&amp;D): 11.0–15.1%, 1–2 seats</li><li>Vlaams Belang (PfE): 25.1–30.7%, 3–5 seats</li><li>Christen-Democratisch en Vlaams (EPP): 11.3–15.6%, 1–2 seats</li><li>Nieuw-Vlaamse Alliantie (ECR): 20.5–25.7%, 3–4 seats</li></ul></div></content>
     <id>https://filipvanlaenen.github.io/flemish_ep_polls/2026-09-15-Ipsos.html</id>
@@ -47,5 +55,5 @@
     <updated>2026-01-21T19:25:34.526143+01:00</updated>
     <dc:date>2026-01-21T19:25:34.526143+01:00</dc:date>
   </entry>
-  <dc:date>2026-09-19T08:55:25.790178+02:00</dc:date>
+  <dc:date>2026-12-03T19:23:07.944961+01:00</dc:date>
 </feed>

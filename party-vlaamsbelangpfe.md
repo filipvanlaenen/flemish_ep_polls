@@ -100,8 +100,8 @@ The following table shows the probability mass function per seat for the [poll a
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
-| 3 | 0.4% | 100% |  |
-| 4 | 78% | 99.6% | Median |
+| 3 | 0.5% | 100% |  |
+| 4 | 78% | 99.5% | Median |
 | 5 | 21% | 21% |  |
 | 6 | 0% | 0% |  |
 
